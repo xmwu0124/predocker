@@ -1,5 +1,29 @@
 [
   {
+    "title": "Research Associate",
+    "institution": "Harvard Business School (Laboratory for Innovation Science at Harvard, HBS AI Institute)",
+    "location": "Harvard Business School (Laboratory for Innovation Science at Harvard, HBS AI Institute)",
+    "deadline": "Rolling",
+    "url": "https://bit.ly/4zS7EjR",
+    "description": "Innovation, Artificial Intelligence, Organizations, Computational Social Science, Data Science",
+    "field": "Innovation, Artificial Intelligence, Organizations, Computational Social Science, Data Science",
+    "scraped_date": "2026-12-02T21:03:43.047048",
+    "is_active": 1,
+    "id": 1
+  },
+  {
+    "title": "Research Specialist (Pre-Doctoral Fellow)",
+    "institution": "Northwestern University",
+    "location": "Northwestern University",
+    "deadline": "December 31, 2026",
+    "url": "https://bit.ly/4Apqgck",
+    "description": "Economics, Law, Public Policy",
+    "field": "Economics, Law, Public Policy",
+    "scraped_date": "2026-12-02T21:03:43.052218",
+    "is_active": 1,
+    "id": 2
+  },
+  {
     "title": "Empirical Researcher",
     "institution": "Berkeley Law",
     "location": "Berkeley Law",
@@ -7,9 +31,9 @@
     "url": "https://bit.ly/4f6Q3gD",
     "description": "Accounting, Finance, Law, Economic History, Political Economy, Public Economics",
     "field": "Accounting, Finance, Law, Economic History, Political Economy, Public Economics",
-    "scraped_date": "2026-12-01T15:25:55.522219",
+    "scraped_date": "2026-12-02T21:03:43.053537",
     "is_active": 1,
-    "id": 1
+    "id": 3
   },
   {
     "title": "Pre-Doctoral Fellow",
@@ -19,9 +43,9 @@
     "url": "https://bit.ly/4tpiWuh",
     "description": "Economics, Education",
     "field": "Economics, Education",
-    "scraped_date": "2026-12-01T15:25:55.522370",
+    "scraped_date": "2026-12-02T21:03:43.053685",
     "is_active": 1,
-    "id": 2
+    "id": 4
   },
   {
     "title": "Pre-doctoral Research Assistant",
@@ -31,9 +55,9 @@
     "url": "https://bit.ly/4AO2fLB",
     "description": "Environmental Economics, Industrial Organization, Public Economics",
     "field": "Environmental Economics, Industrial Organization, Public Economics",
-    "scraped_date": "2026-12-01T15:25:55.522489",
+    "scraped_date": "2026-12-02T21:03:43.053798",
     "is_active": 1,
-    "id": 3
+    "id": 5
   },
   {
     "title": "Postgraduate Associate",
@@ -43,9 +67,9 @@
     "url": "https://bit.ly/4l2hig0",
     "description": "Sociology, Psychology, Behavioral Science, Statistics, Behavioral Economics, or a related field.",
     "field": "Sociology, Psychology, Behavioral Science, Statistics, Behavioral Economics, or a related field.",
-    "scraped_date": "2026-12-01T15:25:55.522588",
+    "scraped_date": "2026-12-02T21:03:43.053895",
     "is_active": 1,
-    "id": 4
+    "id": 6
   },
   {
     "title": "Pre-doc position at the IAE",
@@ -55,9 +79,9 @@
     "url": "https://bit.ly/3UVEzFK",
     "description": "Economics, Data Science",
     "field": "Economics, Data Science",
-    "scraped_date": "2026-12-01T15:25:55.522682",
+    "scraped_date": "2026-12-02T21:03:43.053991",
     "is_active": 1,
-    "id": 5
+    "id": 7
   },
   {
     "title": "Research Associate",
@@ -67,9 +91,9 @@
     "url": "https://bit.ly/4fgCYRV",
     "description": "Urban Economics, Housing Economics, Public Economics, Artificial Intelligence, Data Science",
     "field": "Urban Economics, Housing Economics, Public Economics, Artificial Intelligence, Data Science",
-    "scraped_date": "2026-12-01T15:25:55.522790",
+    "scraped_date": "2026-12-02T21:03:43.054072",
     "is_active": 1,
-    "id": 6
+    "id": 8
   },
   {
     "title": "Full-time Pre-doctoral Research Assistant in Financial Markets",
@@ -79,9 +103,9 @@
     "url": "https://bit.ly/4iVcmXI",
     "description": "Statistics and Econometrics, Financial Economics, Asset Pricing, Quantitative Finance, Risk Management, and Chinese Financial Markets",
     "field": "Statistics and Econometrics, Financial Economics, Asset Pricing, Quantitative Finance, Risk Management, and Chinese Financial Markets",
-    "scraped_date": "2026-12-01T15:25:55.522885",
+    "scraped_date": "2026-12-02T21:03:43.054154",
     "is_active": 1,
-    "id": 7
+    "id": 9
   },
   {
     "title": "Empirical Research Fellow",
@@ -91,9 +115,9 @@
     "url": "https://bit.ly/48o80U9",
     "description": "Accounting",
     "field": "Accounting",
-    "scraped_date": "2026-12-01T15:25:55.522980",
+    "scraped_date": "2026-12-02T21:03:43.054243",
     "is_active": 1,
-    "id": 8
+    "id": 10
   },
   {
     "title": "Research Professional",
@@ -103,9 +127,9 @@
     "url": "https://bit.ly/4iOh21s",
     "description": "Applied Econometrics and Econometric Theory",
     "field": "Applied Econometrics and Econometric Theory",
-    "scraped_date": "2026-12-01T15:25:55.523085",
+    "scraped_date": "2026-12-02T21:03:43.054348",
     "is_active": 1,
-    "id": 9
+    "id": 11
   },
   {
     "title": "Research Professional",
@@ -115,9 +139,9 @@
     "url": "https://bit.ly/4jck9Sf",
     "description": "Global Innovation, China's Economic Growth, and Technological Revolution in the US Service Sector",
     "field": "Global Innovation, China's Economic Growth, and Technological Revolution in the US Service Sector",
-    "scraped_date": "2026-12-01T15:25:55.523191",
+    "scraped_date": "2026-12-02T21:03:43.054452",
     "is_active": 1,
-    "id": 10
+    "id": 12
   },
   {
     "title": "Research Professional",
@@ -127,9 +151,9 @@
     "url": "https://bit.ly/4exSHf8",
     "description": "International Finance, Macro, and Spatial Economics",
     "field": "International Finance, Macro, and Spatial Economics",
-    "scraped_date": "2026-12-01T15:25:55.523294",
+    "scraped_date": "2026-12-02T21:03:43.054554",
     "is_active": 1,
-    "id": 11
+    "id": 13
   },
   {
     "title": "Research Professional",
@@ -139,9 +163,9 @@
     "url": "https://bit.ly/4ANaFTJ",
     "description": "Urban Economics, International Trade, and Industrial Organization",
     "field": "Urban Economics, International Trade, and Industrial Organization",
-    "scraped_date": "2026-12-01T15:25:55.523394",
+    "scraped_date": "2026-12-02T21:03:43.054678",
     "is_active": 1,
-    "id": 12
+    "id": 14
   },
   {
     "title": "Empirical Research Fellow",
@@ -151,9 +175,9 @@
     "url": "https://bit.ly/4kIoyNU",
     "description": "Organizational Behavior, Morality and Ethics, Social Movements, Environmental Sustainability",
     "field": "Organizational Behavior, Morality and Ethics, Social Movements, Environmental Sustainability",
-    "scraped_date": "2026-12-01T15:25:55.523486",
+    "scraped_date": "2026-12-02T21:03:43.054782",
     "is_active": 1,
-    "id": 13
+    "id": 15
   },
   {
     "title": "Pre-Doctoral Research Specialist",
@@ -163,9 +187,9 @@
     "url": "https://bit.ly/4C04ywH",
     "description": "Labor, Microeconomics, Gender Economics",
     "field": "Labor, Microeconomics, Gender Economics",
-    "scraped_date": "2026-12-01T15:25:55.523563",
+    "scraped_date": "2026-12-02T21:03:43.054866",
     "is_active": 1,
-    "id": 14
+    "id": 16
   },
   {
     "title": "Research Assistant",
@@ -175,9 +199,9 @@
     "url": "https://bit.ly/3Wef6YJ",
     "description": "Health Economics, Applied Microeconomics",
     "field": "Health Economics, Applied Microeconomics",
-    "scraped_date": "2026-12-01T15:25:55.523637",
+    "scraped_date": "2026-12-02T21:03:43.054943",
     "is_active": 1,
-    "id": 15
+    "id": 17
   },
   {
     "title": "Research Fellow",
@@ -187,9 +211,9 @@
     "url": "https://bit.ly/4z2Oasl",
     "description": "Development Economics, Political Economy, Labor Economics",
     "field": "Development Economics, Political Economy, Labor Economics",
-    "scraped_date": "2026-12-01T15:25:55.523755",
+    "scraped_date": "2026-12-02T21:03:43.055046",
     "is_active": 1,
-    "id": 16
+    "id": 18
   },
   {
     "title": "Empirical Research Fellow",
@@ -199,9 +223,9 @@
     "url": "https://bit.ly/4BFexam",
     "description": "Accounting",
     "field": "Accounting",
-    "scraped_date": "2026-12-01T15:25:55.523858",
+    "scraped_date": "2026-12-02T21:03:43.055138",
     "is_active": 1,
-    "id": 17
+    "id": 19
   },
   {
     "title": "Behavioral Research Fellow (Pre-Doc)",
@@ -211,9 +235,9 @@
     "url": "https://bit.ly/4Ak25LS",
     "description": "Behavioral Science, Marketing, Organizational Behavior",
     "field": "Behavioral Science, Marketing, Organizational Behavior",
-    "scraped_date": "2026-12-01T15:25:55.523967",
+    "scraped_date": "2026-12-02T21:03:43.055242",
     "is_active": 1,
-    "id": 18
+    "id": 20
   },
   {
     "title": "Econ Predoctoral Technical Associate: Firm AI Adoption with Microdata",
@@ -223,9 +247,9 @@
     "url": "https://bit.ly/484D9Md",
     "description": "Labor Economics, Economics of Innovation and Technological Change, Empirical Macroeconomics, Economics of Artificial Intelligence",
     "field": "Labor Economics, Economics of Innovation and Technological Change, Empirical Macroeconomics, Economics of Artificial Intelligence",
-    "scraped_date": "2026-12-01T15:25:55.524049",
+    "scraped_date": "2026-12-02T21:03:43.055321",
     "is_active": 1,
-    "id": 19
+    "id": 21
   },
   {
     "title": "Research Assistant",
@@ -235,9 +259,9 @@
     "url": "https://bit.ly/4iAOAAf",
     "description": "Economics",
     "field": "Economics",
-    "scraped_date": "2026-12-01T15:25:55.524138",
+    "scraped_date": "2026-12-02T21:03:43.055406",
     "is_active": 1,
-    "id": 20
+    "id": 22
   },
   {
     "title": "Predoctoral Fellow Positions",
@@ -247,9 +271,9 @@
     "url": "http://#",
     "description": "Finance",
     "field": "Finance",
-    "scraped_date": "2026-12-01T15:25:55.524228",
+    "scraped_date": "2026-12-02T21:03:43.055539",
     "is_active": 1,
-    "id": 21
+    "id": 23
   },
   {
     "title": "Predoctoral Research Assistant",
@@ -259,9 +283,9 @@
     "url": "https://bit.ly/4eeDJuo",
     "description": "Public Finance, Macroeconomics, Innovation and R&D Policy, Finance, Economic History",
     "field": "Public Finance, Macroeconomics, Innovation and R&D Policy, Finance, Economic History",
-    "scraped_date": "2026-12-01T15:25:55.524308",
+    "scraped_date": "2026-12-02T21:03:43.055708",
     "is_active": 1,
-    "id": 22
+    "id": 24
   },
   {
     "title": "Pre-doctoral Researcher",
@@ -271,9 +295,9 @@
     "url": "https://bit.ly/4z0a67n",
     "description": "Economics, Finance, Marketing, Accounting, Management, Innovation and Information Management",
     "field": "Economics, Finance, Marketing, Accounting, Management, Innovation and Information Management",
-    "scraped_date": "2026-12-01T15:25:55.524395",
+    "scraped_date": "2026-12-02T21:03:43.055885",
     "is_active": 1,
-    "id": 23
+    "id": 25
   },
   {
     "title": "Research Coordinator",
@@ -283,9 +307,9 @@
     "url": "https://bit.ly/4ikQLJj",
     "description": "Behavioral Science, Data Science, Psychology, Health",
     "field": "Behavioral Science, Data Science, Psychology, Health",
-    "scraped_date": "2026-12-01T15:25:55.524483",
+    "scraped_date": "2026-12-02T21:03:43.056058",
     "is_active": 1,
-    "id": 24
+    "id": 26
   },
   {
     "title": "Pre-Doctoral Research Professional",
@@ -295,9 +319,9 @@
     "url": "https://bit.ly/48domz3",
     "description": "Applied Microeconomics, Labor Economics, Public Economics, Political Economy",
     "field": "Applied Microeconomics, Labor Economics, Public Economics, Political Economy",
-    "scraped_date": "2026-12-01T15:25:55.524566",
+    "scraped_date": "2026-12-02T21:03:43.056187",
     "is_active": 1,
-    "id": 25
+    "id": 27
   },
   {
     "title": "Project Manager and Research Analyst",
@@ -307,9 +331,9 @@
     "url": "https://bit.ly/4BrObIO",
     "description": "R",
     "field": "R",
-    "scraped_date": "2026-12-01T15:25:55.524669",
+    "scraped_date": "2026-12-02T21:03:43.056341",
     "is_active": 1,
-    "id": 26
+    "id": 28
   },
   {
     "title": "Predoctoral Researcher",
@@ -319,9 +343,9 @@
     "url": "https://bit.ly/3UlAQ4g",
     "description": "Health, Public Economics, Applied Microeconomics",
     "field": "Health, Public Economics, Applied Microeconomics",
-    "scraped_date": "2026-12-01T15:25:55.524777",
+    "scraped_date": "2026-12-02T21:03:43.056452",
     "is_active": 1,
-    "id": 27
+    "id": 29
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -331,9 +355,9 @@
     "url": "https://bit.ly/4rti5I7",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.524901",
+    "scraped_date": "2026-12-02T21:03:43.056633",
     "is_active": 1,
-    "id": 28
+    "id": 30
   },
   {
     "title": "Research Technician-Assistant",
@@ -343,9 +367,9 @@
     "url": "https://bit.ly/47JcKU6",
     "description": "Environmental Economics, Industrial Organization, and Trade",
     "field": "Environmental Economics, Industrial Organization, and Trade",
-    "scraped_date": "2026-12-01T15:25:55.524983",
+    "scraped_date": "2026-12-02T21:03:43.056748",
     "is_active": 1,
-    "id": 29
+    "id": 31
   },
   {
     "title": "Research Assistant, Economic Studies Program",
@@ -355,9 +379,9 @@
     "url": "https://bit.ly/3W5aHXX",
     "description": "Economics, Mathematics/Statistics, Public Policy, or other social sciences with a minor in economics",
     "field": "Economics, Mathematics/Statistics, Public Policy, or other social sciences with a minor in economics",
-    "scraped_date": "2026-12-01T15:25:55.525084",
+    "scraped_date": "2026-12-02T21:03:43.056894",
     "is_active": 1,
-    "id": 30
+    "id": 32
   },
   {
     "title": "Senior Research Assistant, The Hamilton Project",
@@ -367,9 +391,9 @@
     "url": "http://#",
     "description": "Economics, Data Science, Statistics, Public Policy, or other social sciences with a minor in economics",
     "field": "Economics, Data Science, Statistics, Public Policy, or other social sciences with a minor in economics",
-    "scraped_date": "2026-12-01T15:25:55.525205",
+    "scraped_date": "2026-12-02T21:03:43.057061",
     "is_active": 1,
-    "id": 31
+    "id": 33
   },
   {
     "title": "Clinical Research Assistant",
@@ -379,9 +403,9 @@
     "url": "https://bit.ly/47GnPoX",
     "description": "Behavioral Science",
     "field": "Behavioral Science",
-    "scraped_date": "2026-12-01T15:25:55.525311",
+    "scraped_date": "2026-12-02T21:03:43.057205",
     "is_active": 1,
-    "id": 32
+    "id": 34
   },
   {
     "title": "Pre-Doctoral Fellow",
@@ -391,9 +415,9 @@
     "url": "https://bit.ly/4eCLTwH",
     "description": "Applied Microeconomics, Health Economics, Public Economics",
     "field": "Applied Microeconomics, Health Economics, Public Economics",
-    "scraped_date": "2026-12-01T15:25:55.525390",
+    "scraped_date": "2026-12-02T21:03:43.057307",
     "is_active": 1,
-    "id": 33
+    "id": 35
   },
   {
     "title": "Research Professional",
@@ -403,9 +427,9 @@
     "url": "https://bit.ly/4zbBa4E",
     "description": "The Research Professional will report to Koichiro Ito, Professor at University of Chicago Harris School of Public Policy. Research projects will focus on evaluating various energy and environmental policies in the US, Japan, China, India, Chile, and other countries by using a variety of methods such as randomized controlled trials, quasi-experimental research design, and structural estimation.",
     "field": "The Research Professional will report to Koichiro Ito, Professor at University of Chicago Harris School of Public Policy. Research projects will focus on evaluating various energy and environmental policies in the US, Japan, China, India, Chile, and other countries by using a variety of methods such as randomized controlled trials, quasi-experimental research design, and structural estimation.",
-    "scraped_date": "2026-12-01T15:25:55.525465",
+    "scraped_date": "2026-12-02T21:03:43.057416",
     "is_active": 1,
-    "id": 34
+    "id": 36
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -415,9 +439,9 @@
     "url": "https://bit.ly/4z5WU1F",
     "description": "Fintech, Cryptocurrencies and Blockchain, Financial Intermediation, and Consumer Finance",
     "field": "Fintech, Cryptocurrencies and Blockchain, Financial Intermediation, and Consumer Finance",
-    "scraped_date": "2026-12-01T15:25:55.525539",
+    "scraped_date": "2026-12-02T21:03:43.057521",
     "is_active": 1,
-    "id": 35
+    "id": 37
   },
   {
     "title": "Staff Associate (Accounting)",
@@ -427,9 +451,9 @@
     "url": "https://bit.ly/4ixbvgS",
     "description": "Accounting",
     "field": "Accounting",
-    "scraped_date": "2026-12-01T15:25:55.525609",
+    "scraped_date": "2026-12-02T21:03:43.057640",
     "is_active": 1,
-    "id": 36
+    "id": 38
   },
   {
     "title": "Pre-Doctoral Research Fellow",
@@ -439,9 +463,9 @@
     "url": "https://bit.ly/47wxMFj",
     "description": "Environmental Economics, Growth and Development, Applied Microeconomics",
     "field": "Environmental Economics, Growth and Development, Applied Microeconomics",
-    "scraped_date": "2026-12-01T15:25:55.525734",
+    "scraped_date": "2026-12-02T21:03:43.057790",
     "is_active": 1,
-    "id": 37
+    "id": 39
   },
   {
     "title": "Predoctoral Fellow",
@@ -451,9 +475,9 @@
     "url": "https://bit.ly/4iwFUM8",
     "description": "Environmental/Energy Economics, Public Finance, Trade, Health",
     "field": "Environmental/Energy Economics, Public Finance, Trade, Health",
-    "scraped_date": "2026-12-01T15:25:55.525849",
+    "scraped_date": "2026-12-02T21:03:43.057938",
     "is_active": 1,
-    "id": 38
+    "id": 40
   },
   {
     "title": "Salata Institute Predoctoral Fellow",
@@ -463,9 +487,9 @@
     "url": "https://bit.ly/4BngQiq",
     "description": "Environmental, Microeconomics, Macroeconomics, Agricultural, Industrial Organization, International Trade, Development, Public",
     "field": "Environmental, Microeconomics, Macroeconomics, Agricultural, Industrial Organization, International Trade, Development, Public",
-    "scraped_date": "2026-12-01T15:25:55.525959",
+    "scraped_date": "2026-12-02T21:03:43.058088",
     "is_active": 1,
-    "id": 39
+    "id": 41
   },
   {
     "title": "Full-Time Research Assistant",
@@ -475,9 +499,9 @@
     "url": "https://bit.ly/4ypqwpM",
     "description": "Health care",
     "field": "Health care",
-    "scraped_date": "2026-12-01T15:25:55.526053",
+    "scraped_date": "2026-12-02T21:03:43.058216",
     "is_active": 1,
-    "id": 40
+    "id": 42
   },
   {
     "title": "Research Professional",
@@ -487,9 +511,9 @@
     "url": "https://bit.ly/4ySSueu",
     "description": "Accounting, Corporate Finance, Applied Microeconomics",
     "field": "Accounting, Corporate Finance, Applied Microeconomics",
-    "scraped_date": "2026-12-01T15:25:55.526159",
+    "scraped_date": "2026-12-02T21:03:43.058365",
     "is_active": 1,
-    "id": 41
+    "id": 43
   },
   {
     "title": "Research Assistant",
@@ -499,9 +523,9 @@
     "url": "https://bit.ly/4zxzQIX",
     "description": "Microeconomics, Urban, Labor, Finance",
     "field": "Microeconomics, Urban, Labor, Finance",
-    "scraped_date": "2026-12-01T15:25:55.526236",
+    "scraped_date": "2026-12-02T21:03:43.058473",
     "is_active": 1,
-    "id": 42
+    "id": 44
   },
   {
     "title": "Research Professional",
@@ -511,9 +535,9 @@
     "url": "https://bit.ly/4yDxF69",
     "description": "Health, AI, Machine learning",
     "field": "Health, AI, Machine learning",
-    "scraped_date": "2026-12-01T15:25:55.526324",
+    "scraped_date": "2026-12-02T21:03:43.058611",
     "is_active": 1,
-    "id": 43
+    "id": 45
   },
   {
     "title": "Predoctoral Fellow",
@@ -523,9 +547,9 @@
     "url": "https://bit.ly/4hZYTxj",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.526428",
+    "scraped_date": "2026-12-02T21:03:43.058761",
     "is_active": 1,
-    "id": 44
+    "id": 46
   },
   {
     "title": "Pre-Doctoral Fellow",
@@ -535,9 +559,9 @@
     "url": "https://bit.ly/4yAJGJz",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.526543",
+    "scraped_date": "2026-12-02T21:03:43.058941",
     "is_active": 1,
-    "id": 45
+    "id": 47
   },
   {
     "title": "Pre-Doctoral Technical Associate Position",
@@ -547,9 +571,9 @@
     "url": "https://bit.ly/4dy3eX7",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.526646",
+    "scraped_date": "2026-12-02T21:03:43.059090",
     "is_active": 1,
-    "id": 46
+    "id": 48
   },
   {
     "title": "Predoctoral Research Associate",
@@ -559,9 +583,9 @@
     "url": "https://bit.ly/4zaCRyR",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.526767",
+    "scraped_date": "2026-12-02T21:03:43.059199",
     "is_active": 1,
-    "id": 47
+    "id": 49
   },
   {
     "title": "Pre-Doctoral Program – Global Talent Common Application",
@@ -571,9 +595,9 @@
     "url": "https://bit.ly/4zej8hG",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.526883",
+    "scraped_date": "2026-12-02T21:03:43.059313",
     "is_active": 1,
-    "id": 48
+    "id": 50
   },
   {
     "title": "Predoc Research and Communications Coordinator",
@@ -583,9 +607,9 @@
     "url": "https://bit.ly/4ynHYM4",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.526991",
+    "scraped_date": "2026-12-02T21:03:43.059415",
     "is_active": 1,
-    "id": 49
+    "id": 51
   },
   {
     "title": "Predoc Research Coordinator",
@@ -595,9 +619,9 @@
     "url": "https://bit.ly/4yvcsMl",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527096",
+    "scraped_date": "2026-12-02T21:03:43.059514",
     "is_active": 1,
-    "id": 50
+    "id": 52
   },
   {
     "title": "Economics Research Specialist",
@@ -607,9 +631,9 @@
     "url": "https://bit.ly/3VmR0KN",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527199",
+    "scraped_date": "2026-12-02T21:03:43.059651",
     "is_active": 1,
-    "id": 51
+    "id": 53
   },
   {
     "title": "Economics Research Specialist",
@@ -619,9 +643,9 @@
     "url": "https://bit.ly/3W33A1T",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527300",
+    "scraped_date": "2026-12-02T21:03:43.059760",
     "is_active": 1,
-    "id": 52
+    "id": 54
   },
   {
     "title": "Junior Research Scientist",
@@ -631,9 +655,9 @@
     "url": "https://bit.ly/47v7e7d",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527403",
+    "scraped_date": "2026-12-02T21:03:43.059857",
     "is_active": 1,
-    "id": 53
+    "id": 55
   },
   {
     "title": "Empirical Research Fellow",
@@ -643,9 +667,9 @@
     "url": "https://bit.ly/4xVvdqY",
     "description": ": Finance",
     "field": ": Finance",
-    "scraped_date": "2026-12-01T15:25:55.527508",
+    "scraped_date": "2026-12-02T21:03:43.059958",
     "is_active": 1,
-    "id": 54
+    "id": 56
   },
   {
     "title": "Empirical Research Fellows",
@@ -655,9 +679,9 @@
     "url": "https://bit.ly/46VfZrc",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527608",
+    "scraped_date": "2026-12-02T21:03:43.060057",
     "is_active": 1,
-    "id": 55
+    "id": 57
   },
   {
     "title": "Pre-Doctoral Researcher, Education",
@@ -667,9 +691,9 @@
     "url": "https://bit.ly/3Sk8PZb",
     "description": "Economics, Education",
     "field": "Economics, Education",
-    "scraped_date": "2026-12-01T15:25:55.527681",
+    "scraped_date": "2026-12-02T21:03:43.060128",
     "is_active": 1,
-    "id": 56
+    "id": 58
   },
   {
     "title": "Pre-Doctoral Researcher, Workforce",
@@ -679,9 +703,9 @@
     "url": "https://bit.ly/4v0oRpy",
     "description": "Economics, Workforce/Labor, Education",
     "field": "Economics, Workforce/Labor, Education",
-    "scraped_date": "2026-12-01T15:25:55.527771",
+    "scraped_date": "2026-12-02T21:03:43.060203",
     "is_active": 1,
-    "id": 57
+    "id": 59
   },
   {
     "title": "Predoctoral Fellow",
@@ -691,9 +715,9 @@
     "url": "https://bit.ly/4xVMGQh",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527877",
+    "scraped_date": "2026-12-02T21:03:43.060313",
     "is_active": 1,
-    "id": 58
+    "id": 60
   },
   {
     "title": "Predoctoral Research Associate",
@@ -703,9 +727,9 @@
     "url": "https://bit.ly/3Vn96MG",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.527981",
+    "scraped_date": "2026-12-02T21:03:43.060412",
     "is_active": 1,
-    "id": 59
+    "id": 61
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -715,9 +739,9 @@
     "url": "https://bit.ly/4AGEW74",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528086",
+    "scraped_date": "2026-12-02T21:03:43.060511",
     "is_active": 1,
-    "id": 60
+    "id": 62
   },
   {
     "title": "Statistician (Research Assistant)",
@@ -727,9 +751,9 @@
     "url": "https://bit.ly/4iNYQ9Z",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528189",
+    "scraped_date": "2026-12-02T21:03:43.060632",
     "is_active": 1,
-    "id": 61
+    "id": 63
   },
   {
     "title": "Pre-Doctoral Fellow",
@@ -739,9 +763,9 @@
     "url": "https://bit.ly/3VcFTUE",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528291",
+    "scraped_date": "2026-12-02T21:03:43.060733",
     "is_active": 1,
-    "id": 62
+    "id": 64
   },
   {
     "title": "Predoctoral Research Scholar",
@@ -751,9 +775,9 @@
     "url": "https://bit.ly/4hevCzP",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528391",
+    "scraped_date": "2026-12-02T21:03:43.060828",
     "is_active": 1,
-    "id": 63
+    "id": 65
   },
   {
     "title": "Predoctoral Research Scholar",
@@ -763,9 +787,9 @@
     "url": "https://bit.ly/4d6kYJ2",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528490",
+    "scraped_date": "2026-12-02T21:03:43.060922",
     "is_active": 1,
-    "id": 64
+    "id": 66
   },
   {
     "title": "Predoctoral Research Scholar",
@@ -775,9 +799,9 @@
     "url": "https://bit.ly/4ylZ510",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528592",
+    "scraped_date": "2026-12-02T21:03:43.061021",
     "is_active": 1,
-    "id": 65
+    "id": 67
   },
   {
     "title": "Predoctoral Research Scholar",
@@ -787,9 +811,9 @@
     "url": "https://bit.ly/4rz4sqU",
     "description": ": Sociology",
     "field": ": Sociology",
-    "scraped_date": "2026-12-01T15:25:55.528688",
+    "scraped_date": "2026-12-02T21:03:43.061118",
     "is_active": 1,
-    "id": 66
+    "id": 68
   },
   {
     "title": "Research Professional",
@@ -799,9 +823,9 @@
     "url": "https://bit.ly/3TiV7Ha",
     "description": ": Finance",
     "field": ": Finance",
-    "scraped_date": "2026-12-01T15:25:55.528808",
+    "scraped_date": "2026-12-02T21:03:43.061215",
     "is_active": 1,
-    "id": 67
+    "id": 69
   },
   {
     "title": "Research Professional",
@@ -811,9 +835,9 @@
     "url": "https://bit.ly/4hIYxw2",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.528911",
+    "scraped_date": "2026-12-02T21:03:43.061312",
     "is_active": 1,
-    "id": 68
+    "id": 70
   },
   {
     "title": "Predoctoral Research Associate",
@@ -823,9 +847,9 @@
     "url": "https://bit.ly/4ruWtLi",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529011",
+    "scraped_date": "2026-12-02T21:03:43.061408",
     "is_active": 1,
-    "id": 69
+    "id": 71
   },
   {
     "title": "Research Fellow",
@@ -835,9 +859,9 @@
     "url": "https://bit.ly/4iNztVS",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529110",
+    "scraped_date": "2026-12-02T21:03:43.061503",
     "is_active": 1,
-    "id": 70
+    "id": 72
   },
   {
     "title": "Pre-Doctoral Technical Associate Position",
@@ -847,9 +871,9 @@
     "url": "https://bit.ly/4d5k3Zk",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529210",
+    "scraped_date": "2026-12-02T21:03:43.061619",
     "is_active": 1,
-    "id": 71
+    "id": 73
   },
   {
     "title": "Pre-Doctoral Technical Associate Position",
@@ -859,9 +883,9 @@
     "url": "https://bit.ly/4dVark2",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529312",
+    "scraped_date": "2026-12-02T21:03:43.061724",
     "is_active": 1,
-    "id": 72
+    "id": 74
   },
   {
     "title": "Pre-Doctoral Technical Associate Position",
@@ -871,9 +895,9 @@
     "url": "https://bit.ly/4yfkFny",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529419",
+    "scraped_date": "2026-12-02T21:03:43.061826",
     "is_active": 1,
-    "id": 73
+    "id": 75
   },
   {
     "title": "Staff Associate - Finance",
@@ -883,9 +907,9 @@
     "url": "https://bit.ly/3TgF5O0",
     "description": ": Finance",
     "field": ": Finance",
-    "scraped_date": "2026-12-01T15:25:55.529517",
+    "scraped_date": "2026-12-02T21:03:43.061921",
     "is_active": 1,
-    "id": 74
+    "id": 76
   },
   {
     "title": "Full-Time Research Professional (pre-doctoral)",
@@ -895,9 +919,9 @@
     "url": "https://bit.ly/3V5WhWY",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529629",
+    "scraped_date": "2026-12-02T21:03:43.062023",
     "is_active": 1,
-    "id": 75
+    "id": 77
   },
   {
     "title": "Pre-Doctoral Research Associate",
@@ -907,9 +931,9 @@
     "url": "https://bit.ly/46BM5rH",
     "description": ": Labor, Public Economics, Public Policy, and Education",
     "field": ": Labor, Public Economics, Public Policy, and Education",
-    "scraped_date": "2026-12-01T15:25:55.529747",
+    "scraped_date": "2026-12-02T21:03:43.062118",
     "is_active": 1,
-    "id": 76
+    "id": 78
   },
   {
     "title": "Pre-Doctoral Fellow",
@@ -919,9 +943,9 @@
     "url": "https://bit.ly/4rhqNZU",
     "description": ": Development, Behavioral Economics",
     "field": ": Development, Behavioral Economics",
-    "scraped_date": "2026-12-01T15:25:55.529855",
+    "scraped_date": "2026-12-02T21:03:43.062218",
     "is_active": 1,
-    "id": 77
+    "id": 79
   },
   {
     "title": "Full-Time Research Professional (pre-doctoral)",
@@ -931,9 +955,9 @@
     "url": "https://bit.ly/4hmfAmu",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.529963",
+    "scraped_date": "2026-12-02T21:03:43.062322",
     "is_active": 1,
-    "id": 78
+    "id": 80
   },
   {
     "title": "Research Professional",
@@ -943,9 +967,9 @@
     "url": "https://bit.ly/4h1vW51",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.530065",
+    "scraped_date": "2026-12-02T21:03:43.062419",
     "is_active": 1,
-    "id": 79
+    "id": 81
   },
   {
     "title": "Predoctoral Research Specialist",
@@ -955,9 +979,9 @@
     "url": "https://bit.ly/4yJQJzJ",
     "description": ": Macroeconomics, Household Finance, and Inequality",
     "field": ": Macroeconomics, Household Finance, and Inequality",
-    "scraped_date": "2026-12-01T15:25:55.530165",
+    "scraped_date": "2026-12-02T21:03:43.062517",
     "is_active": 1,
-    "id": 80
+    "id": 82
   },
   {
     "title": "Research Assistant, Finance, Accounting & Economics",
@@ -967,9 +991,9 @@
     "url": "https://bit.ly/4yDgnWV",
     "description": ":",
     "field": ":",
-    "scraped_date": "2026-12-01T15:25:55.530265",
+    "scraped_date": "2026-12-02T21:03:43.062628",
     "is_active": 1,
-    "id": 81
+    "id": 83
   },
   {
     "title": "Predoctoral Research Specialist",
@@ -979,9 +1003,9 @@
     "url": "https://bit.ly/4dFtX3X",
     "description": "M",
     "field": "M",
-    "scraped_date": "2026-12-01T15:25:55.530359",
+    "scraped_date": "2026-12-02T21:03:43.062725",
     "is_active": 1,
-    "id": 82
+    "id": 84
   },
   {
     "title": "RA/Senior Editor (contractual)",
@@ -991,9 +1015,9 @@
     "url": "https://bit.ly/4x6rIxI",
     "description": "Macrofinance, international finance, policy",
     "field": "Macrofinance, international finance, policy",
-    "scraped_date": "2026-12-01T15:25:55.530460",
+    "scraped_date": "2026-12-02T21:03:43.062827",
     "is_active": 1,
-    "id": 83
+    "id": 85
   },
   {
     "title": "Research Professional",
@@ -1003,9 +1027,9 @@
     "url": "https://bit.ly/4cKIElZ",
     "description": "Applied AI, post-training, AI alignment, AI governance, economics of AI",
     "field": "Applied AI, post-training, AI alignment, AI governance, economics of AI",
-    "scraped_date": "2026-12-01T15:25:55.530561",
+    "scraped_date": "2026-12-02T21:03:43.062925",
     "is_active": 1,
-    "id": 84
+    "id": 86
   },
   {
     "title": "Stanford GSB Research Fellows Program",
@@ -1015,9 +1039,9 @@
     "url": "https://stanford.io/3V5HefO",
     "description": "Economics, Finance, Accounting, Organizational Behavior",
     "field": "Economics, Finance, Accounting, Organizational Behavior",
-    "scraped_date": "2026-12-01T15:25:55.530658",
+    "scraped_date": "2026-12-02T21:03:43.063017",
     "is_active": 1,
-    "id": 85
+    "id": 87
   },
   {
     "title": "Research Intern",
@@ -1027,9 +1051,9 @@
     "url": "https://bit.ly/4hnRTuU",
     "description": "Development Economics, Political Economy, Taxation",
     "field": "Development Economics, Political Economy, Taxation",
-    "scraped_date": "2026-12-01T15:25:55.530780",
+    "scraped_date": "2026-12-02T21:03:43.063114",
     "is_active": 1,
-    "id": 86
+    "id": 88
   },
   {
     "title": "Research Associate",
@@ -1039,9 +1063,9 @@
     "url": "https://bit.ly/3UNwqmt",
     "description": "Development Economics, Political Economy, Taxation",
     "field": "Development Economics, Political Economy, Taxation",
-    "scraped_date": "2026-12-01T15:25:55.530882",
+    "scraped_date": "2026-12-02T21:03:43.063208",
     "is_active": 1,
-    "id": 87
+    "id": 89
   },
   {
     "title": "Research Professional",
@@ -1051,9 +1075,9 @@
     "url": "https://bit.ly/3SVuCY6",
     "description": "Public economics, inequality, labor economics, household finance, corporate finance, asset pricing, machine learning, macroeconomics, fiscal policy, behavioral economics, spatial economics, urban economics, industrial organization, and housing",
     "field": "Public economics, inequality, labor economics, household finance, corporate finance, asset pricing, machine learning, macroeconomics, fiscal policy, behavioral economics, spatial economics, urban economics, industrial organization, and housing",
-    "scraped_date": "2026-12-01T15:25:55.530989",
+    "scraped_date": "2026-12-02T21:03:43.063315",
     "is_active": 1,
-    "id": 88
+    "id": 90
   },
   {
     "title": "Junior/Assistant Specialist",
@@ -1063,9 +1087,9 @@
     "url": "https://bit.ly/3UGFIkg",
     "description": "Behavioral economics and finance, intersecting with topics in applied microeconomics, macro-finance, labor, and health",
     "field": "Behavioral economics and finance, intersecting with topics in applied microeconomics, macro-finance, labor, and health",
-    "scraped_date": "2026-12-01T15:25:55.531127",
+    "scraped_date": "2026-12-02T21:03:43.063426",
     "is_active": 1,
-    "id": 89
+    "id": 91
   },
   {
     "title": "Predoctoral Research Professional",
@@ -1075,9 +1099,9 @@
     "url": "https://bit.ly/4xNIp26",
     "description": "Gender and Family; Public Economics; Public Policy; Microeconomics; Applied Econometrics",
     "field": "Gender and Family; Public Economics; Public Policy; Microeconomics; Applied Econometrics",
-    "scraped_date": "2026-12-01T15:25:55.531241",
+    "scraped_date": "2026-12-02T21:03:43.063517",
     "is_active": 1,
-    "id": 90
+    "id": 92
   },
   {
     "title": "Research Professional",
@@ -1087,9 +1111,9 @@
     "url": "https://bit.ly/4gUfWjH",
     "description": "Microeconomics, history of economics",
     "field": "Microeconomics, history of economics",
-    "scraped_date": "2026-12-01T15:25:55.531343",
+    "scraped_date": "2026-12-02T21:03:43.063635",
     "is_active": 1,
-    "id": 91
+    "id": 93
   },
   {
     "title": "Predoctoral Fellow",
@@ -1099,9 +1123,9 @@
     "url": "https://bit.ly/466aGVi",
     "description": "Economics, Public Economics, Public Policy, Big Data, Statistics, Economic Mobility, Labor Markets, Econometrics, Education, Social Capital",
     "field": "Economics, Public Economics, Public Policy, Big Data, Statistics, Economic Mobility, Labor Markets, Econometrics, Education, Social Capital",
-    "scraped_date": "2026-12-01T15:25:55.531452",
+    "scraped_date": "2026-12-02T21:03:43.063742",
     "is_active": 1,
-    "id": 92
+    "id": 94
   },
   {
     "title": "Predoctoral Research Assistant",
@@ -1111,9 +1135,9 @@
     "url": "https://bit.ly/4guNTbS",
     "description": "Health economics and applied econometrics",
     "field": "Health economics and applied econometrics",
-    "scraped_date": "2026-12-01T15:25:55.531528",
+    "scraped_date": "2026-12-02T21:03:43.063817",
     "is_active": 1,
-    "id": 93
+    "id": 95
   },
   {
     "title": "Predoctoral Research Specialist",
@@ -1123,9 +1147,9 @@
     "url": "https://bit.ly/4qFFmX3",
     "description": "Empirical macrofinance, macroeconomics, finance, policy",
     "field": "Empirical macrofinance, macroeconomics, finance, policy",
-    "scraped_date": "2026-12-01T15:25:55.531630",
+    "scraped_date": "2026-12-02T21:03:43.063913",
     "is_active": 1,
-    "id": 94
+    "id": 96
   },
   {
     "title": "Economics Research Specialist: Market Shaping Solutions to Global Challenges",
@@ -1135,9 +1159,9 @@
     "url": "https://bit.ly/4hUxzSR",
     "description": "Microeconomics, Statistics and Econometrics, Market Shaping, Public Policy",
     "field": "Microeconomics, Statistics and Econometrics, Market Shaping, Public Policy",
-    "scraped_date": "2026-12-01T15:25:55.531770",
+    "scraped_date": "2026-12-02T21:03:43.064005",
     "is_active": 1,
-    "id": 95
+    "id": 97
   },
   {
     "title": "Technical Associate",
@@ -1147,9 +1171,9 @@
     "url": "https://bit.ly/4glnXzf",
     "description": "Development and macroeconomics",
     "field": "Development and macroeconomics",
-    "scraped_date": "2026-12-01T15:25:55.531903",
+    "scraped_date": "2026-12-02T21:03:43.064113",
     "is_active": 1,
-    "id": 96
+    "id": 98
   },
   {
     "title": "Senior Research Specialist  (pre-doc)",
@@ -1159,9 +1183,9 @@
     "url": "https://bit.ly/4xP280Q",
     "description": "Public economics",
     "field": "Public economics",
-    "scraped_date": "2026-12-01T15:25:55.531996",
+    "scraped_date": "2026-12-02T21:03:43.064200",
     "is_active": 1,
-    "id": 97
+    "id": 99
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -1171,9 +1195,9 @@
     "url": "https://bit.ly/4cRiuxM",
     "description": "Applied Microeconomics, real estate, urban economics, household finance, public finance, industrial organization, development",
     "field": "Applied Microeconomics, real estate, urban economics, household finance, public finance, industrial organization, development",
-    "scraped_date": "2026-12-01T15:25:55.532079",
+    "scraped_date": "2026-12-02T21:03:43.064276",
     "is_active": 1,
-    "id": 98
+    "id": 100
   },
   {
     "title": "Research Assistant",
@@ -1183,9 +1207,9 @@
     "url": "https://bit.ly/4wDIMuE",
     "description": "Economic history, Education, Finance, Health, Labor, Macroeconomics, Microeconomics, Public Economics",
     "field": "Economic history, Education, Finance, Health, Labor, Macroeconomics, Microeconomics, Public Economics",
-    "scraped_date": "2026-12-01T15:25:55.532168",
+    "scraped_date": "2026-12-02T21:03:43.064361",
     "is_active": 1,
-    "id": 99
+    "id": 101
   },
   {
     "title": "Stanford Law School Empirical Research Fellowship",
@@ -1195,9 +1219,9 @@
     "url": "https://bit.ly/4zpBEVi",
     "description": "Law and economics; public policy; political economy; economics of crime",
     "field": "Law and economics; public policy; political economy; economics of crime",
-    "scraped_date": "2026-12-01T15:25:55.532275",
+    "scraped_date": "2026-12-02T21:03:43.064462",
     "is_active": 1,
-    "id": 100
+    "id": 102
   },
   {
     "title": "Research Professional",
@@ -1207,9 +1231,9 @@
     "url": "https://bit.ly/45CKBwU",
     "description": "Health economics",
     "field": "Health economics",
-    "scraped_date": "2026-12-01T15:25:55.532353",
+    "scraped_date": "2026-12-02T21:03:43.064536",
     "is_active": 1,
-    "id": 101
+    "id": 103
   },
   {
     "title": "Research Economist – Supply Chains and Economic Security",
@@ -1219,9 +1243,9 @@
     "url": "https://bit.ly/4i7nn9t",
     "description": "International, Operations, Microeconomics, Public Policy",
     "field": "International, Operations, Microeconomics, Public Policy",
-    "scraped_date": "2026-12-01T15:25:55.532454",
+    "scraped_date": "2026-12-02T21:03:43.064658",
     "is_active": 1,
-    "id": 102
+    "id": 104
   },
   {
     "title": "Junior Specialist/Assistant Specialist",
@@ -1231,9 +1255,9 @@
     "url": "https://bit.ly/3SpDipi",
     "description": "RCTs (Financial Inclusion, Entrepreneurship, and Skills formation)",
     "field": "RCTs (Financial Inclusion, Entrepreneurship, and Skills formation)",
-    "scraped_date": "2026-12-01T15:25:55.532556",
+    "scraped_date": "2026-12-02T21:03:43.064771",
     "is_active": 1,
-    "id": 103
+    "id": 105
   },
   {
     "title": "Research Analyst - Evidence Aggregation and Data Science",
@@ -1243,9 +1267,9 @@
     "url": "https://bit.ly/4qcK8eb",
     "description": "Statistics and Econometrics, AI, Computer Science, Data Science and Tech Innovation, Meta-analysis",
     "field": "Statistics and Econometrics, AI, Computer Science, Data Science and Tech Innovation, Meta-analysis",
-    "scraped_date": "2026-12-01T15:25:55.532664",
+    "scraped_date": "2026-12-02T21:03:43.064875",
     "is_active": 1,
-    "id": 104
+    "id": 106
   },
   {
     "title": "Pre-Doctoral Researcher, Policy Impacts",
@@ -1255,9 +1279,9 @@
     "url": "https://bit.ly/45dJmEc",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.532778",
+    "scraped_date": "2026-12-02T21:03:43.064964",
     "is_active": 1,
-    "id": 105
+    "id": 107
   },
   {
     "title": "Pre-Doctoral Research Associate: Accounting",
@@ -1267,9 +1291,9 @@
     "url": "https://bit.ly/4hNLIAZ",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.532886",
+    "scraped_date": "2026-12-02T21:03:43.065067",
     "is_active": 1,
-    "id": 106
+    "id": 108
   },
   {
     "title": "Research Associate",
@@ -1279,9 +1303,9 @@
     "url": "https://bit.ly/4pUpU9a",
     "description": "AI & Entrepreneurship",
     "field": "AI & Entrepreneurship",
-    "scraped_date": "2026-12-01T15:25:55.532964",
+    "scraped_date": "2026-12-02T21:03:43.065139",
     "is_active": 1,
-    "id": 107
+    "id": 109
   },
   {
     "title": "Research Associate (Lab Manager)",
@@ -1291,9 +1315,9 @@
     "url": "https://bit.ly/4yz1mX4",
     "description": "Marketing, Behavioral Science",
     "field": "Marketing, Behavioral Science",
-    "scraped_date": "2026-12-01T15:25:55.533063",
+    "scraped_date": "2026-12-02T21:03:43.065211",
     "is_active": 1,
-    "id": 108
+    "id": 110
   },
   {
     "title": "Pre-Doctoral Research Associate",
@@ -1303,9 +1327,9 @@
     "url": "https://bit.ly/455YEdU",
     "description": "Economics, Labor Economics, Accounting, Finance",
     "field": "Economics, Labor Economics, Accounting, Finance",
-    "scraped_date": "2026-12-01T15:25:55.533224",
+    "scraped_date": "2026-12-02T21:03:43.065313",
     "is_active": 1,
-    "id": 109
+    "id": 111
   },
   {
     "title": "Pre-Doc in Global Sustainability and Applied Economics",
@@ -1315,9 +1339,9 @@
     "url": "https://bit.ly/4bdAeD5",
     "description": "Environmental, Public Policy",
     "field": "Environmental, Public Policy",
-    "scraped_date": "2026-12-01T15:25:55.533370",
+    "scraped_date": "2026-12-02T21:03:43.065410",
     "is_active": 1,
-    "id": 110
+    "id": 112
   },
   {
     "title": "Full-Time Researcher (Finance)",
@@ -1327,9 +1351,9 @@
     "url": "https://bit.ly/3SA8zW8",
     "description": "The research area may cover all subfields of finance, including asset pricing, corporate finance, household finance, macro finance, international finance, and fintech.",
     "field": "The research area may cover all subfields of finance, including asset pricing, corporate finance, household finance, macro finance, international finance, and fintech.",
-    "scraped_date": "2026-12-01T15:25:55.533567",
+    "scraped_date": "2026-12-02T21:03:43.065508",
     "is_active": 1,
-    "id": 111
+    "id": 113
   },
   {
     "title": "Research Associate",
@@ -1339,9 +1363,9 @@
     "url": "https://bit.ly/4wpM3xR",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.533782",
+    "scraped_date": "2026-12-02T21:03:43.065674",
     "is_active": 1,
-    "id": 112
+    "id": 114
   },
   {
     "title": "2026-E Research Pre-Doctoral Fellow",
@@ -1351,9 +1375,9 @@
     "url": "https://bit.ly/44hatxH",
     "description": "Urban economics and technology",
     "field": "Urban economics and technology",
-    "scraped_date": "2026-12-01T15:25:55.533964",
+    "scraped_date": "2026-12-02T21:03:43.065791",
     "is_active": 1,
-    "id": 113
+    "id": 115
   },
   {
     "title": "Pre-Doctoral Research Fellow",
@@ -1363,9 +1387,9 @@
     "url": "https://bit.ly/4vAySu8",
     "description": "The job will involve research in applied microeconomics, focusing on projects on the digital economy, transportation and urban economics, and industrial organization.",
     "field": "The job will involve research in applied microeconomics, focusing on projects on the digital economy, transportation and urban economics, and industrial organization.",
-    "scraped_date": "2026-12-01T15:25:55.534292",
+    "scraped_date": "2026-12-02T21:03:43.065989",
     "is_active": 1,
-    "id": 114
+    "id": 116
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -1375,9 +1399,9 @@
     "url": "https://bit.ly/4uVBTEi",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.534467",
+    "scraped_date": "2026-12-02T21:03:43.066094",
     "is_active": 1,
-    "id": 115
+    "id": 117
   },
   {
     "title": "Collective Lab Technician",
@@ -1387,9 +1411,9 @@
     "url": "https://bit.ly/4xwfsbf",
     "description": ": Psychology, public health, digital health, or general research focused on youth mental health and related areas.",
     "field": ": Psychology, public health, digital health, or general research focused on youth mental health and related areas.",
-    "scraped_date": "2026-12-01T15:25:55.534633",
+    "scraped_date": "2026-12-02T21:03:43.066194",
     "is_active": 1,
-    "id": 116
+    "id": 118
   },
   {
     "title": "Research Assistant (Pre-Doc)",
@@ -1399,9 +1423,9 @@
     "url": "https://bit.ly/4ers9eC",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.534814",
+    "scraped_date": "2026-12-02T21:03:43.066292",
     "is_active": 1,
-    "id": 117
+    "id": 119
   },
   {
     "title": "Development and Experimental Economics Research Fellow (Tobin Pre-Doc)",
@@ -1411,9 +1435,9 @@
     "url": "https://bit.ly/4uDP7Fg",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.534991",
+    "scraped_date": "2026-12-02T21:03:43.066401",
     "is_active": 1,
-    "id": 118
+    "id": 120
   },
   {
     "title": "Research Associate (Gender Portfolio) – Inclusion Economics India Centre",
@@ -1423,9 +1447,9 @@
     "url": "https://bit.ly/3SbLXeC",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.535170",
+    "scraped_date": "2026-12-02T21:03:43.066506",
     "is_active": 1,
-    "id": 119
+    "id": 121
   },
   {
     "title": "Research Scientist",
@@ -1435,9 +1459,9 @@
     "url": "https://bit.ly/4oxtNQl",
     "description": ": This role will focus on measuring and analyzing the development of globalization based on country-level and firm-level data.",
     "field": ": This role will focus on measuring and analyzing the development of globalization based on country-level and firm-level data.",
-    "scraped_date": "2026-12-01T15:25:55.535310",
+    "scraped_date": "2026-12-02T21:03:43.066579",
     "is_active": 1,
-    "id": 120
+    "id": 122
   },
   {
     "title": "(Senior) Research/Data Analyst, Housing Center",
@@ -1447,9 +1471,9 @@
     "url": "https://bit.ly/43KNdYy",
     "description": ": Housing policy",
     "field": ": Housing policy",
-    "scraped_date": "2026-12-01T15:25:55.535623",
+    "scraped_date": "2026-12-02T21:03:43.066797",
     "is_active": 1,
-    "id": 121
+    "id": 123
   },
   {
     "title": "Research Assistant: Foreign and Defense Policy; Demographics and Political Economy",
@@ -1459,9 +1483,9 @@
     "url": "https://bit.ly/4frCcTg",
     "description": "Demographics and political economy",
     "field": "Demographics and political economy",
-    "scraped_date": "2026-12-01T15:25:55.535812",
+    "scraped_date": "2026-12-02T21:03:43.066901",
     "is_active": 1,
-    "id": 122
+    "id": 124
   },
   {
     "title": "Research Assistant, Economic Policy Studies",
@@ -1471,9 +1495,9 @@
     "url": "https://bit.ly/4enf9aW",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.536068",
+    "scraped_date": "2026-12-02T21:03:43.067011",
     "is_active": 1,
-    "id": 123
+    "id": 125
   },
   {
     "title": "Research Assistant, Health Care and Budget Policy",
@@ -1483,9 +1507,9 @@
     "url": "https://bit.ly/4ec2tmi",
     "description": "Health care policy, the federal budget, and entitlement program reform",
     "field": "Health care policy, the federal budget, and entitlement program reform",
-    "scraped_date": "2026-12-01T15:25:55.536307",
+    "scraped_date": "2026-12-02T21:03:43.067118",
     "is_active": 1,
-    "id": 124
+    "id": 126
   },
   {
     "title": "Pre-Doctoral Researcher, Health Care & AI",
@@ -1495,9 +1519,9 @@
     "url": "https://bit.ly/4x3VTqx",
     "description": "Economics, AI, Health Care",
     "field": "Economics, AI, Health Care",
-    "scraped_date": "2026-12-01T15:25:55.536436",
+    "scraped_date": "2026-12-02T21:03:43.067217",
     "is_active": 1,
-    "id": 125
+    "id": 127
   },
   {
     "title": "Pre-Doc in Applied AI",
@@ -1507,9 +1531,9 @@
     "url": "https://bit.ly/4nRYwaJ",
     "description": "Data Science and Tech Innovation, Urban, Artificial Intelligence",
     "field": "Data Science and Tech Innovation, Urban, Artificial Intelligence",
-    "scraped_date": "2026-12-01T15:25:55.536544",
+    "scraped_date": "2026-12-02T21:03:43.067312",
     "is_active": 1,
-    "id": 126
+    "id": 128
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -1519,9 +1543,9 @@
     "url": "https://bit.ly/4fhccdd",
     "description": "Development economics, labor economics",
     "field": "Development economics, labor economics",
-    "scraped_date": "2026-12-01T15:25:55.536644",
+    "scraped_date": "2026-12-02T21:03:43.067405",
     "is_active": 1,
-    "id": 127
+    "id": 129
   },
   {
     "title": "Senior Research Data Support Analyst, YSE",
@@ -1531,9 +1555,9 @@
     "url": "https://bit.ly/4nHi4yn",
     "description": "Environment and sustainability, AI/ML systems, operations, and statistics",
     "field": "Environment and sustainability, AI/ML systems, operations, and statistics",
-    "scraped_date": "2026-12-01T15:25:55.536895",
+    "scraped_date": "2026-12-02T21:03:43.067607",
     "is_active": 1,
-    "id": 128
+    "id": 130
   },
   {
     "title": "Andersen Institute Pre-Doctoral Research Assistants",
@@ -1543,9 +1567,9 @@
     "url": "https://bit.ly/4uqjiAs",
     "description": "Applied Microeconomics / Macro Finance",
     "field": "Applied Microeconomics / Macro Finance",
-    "scraped_date": "2026-12-01T15:25:55.536984",
+    "scraped_date": "2026-12-02T21:03:43.067691",
     "is_active": 1,
-    "id": 129
+    "id": 131
   },
   {
     "title": "EPA Fellowship in Environmental Economics",
@@ -1555,9 +1579,9 @@
     "url": "https://bit.ly/492aNTJ",
     "description": "Economics, Environmental, Labor, Microeconomics, Public Economics, Statistics and Econometrics",
     "field": "Economics, Environmental, Labor, Microeconomics, Public Economics, Statistics and Econometrics",
-    "scraped_date": "2026-12-01T15:25:55.537091",
+    "scraped_date": "2026-12-02T21:03:43.067801",
     "is_active": 1,
-    "id": 130
+    "id": 132
   },
   {
     "title": "Pre-Doctoral Research Associate",
@@ -1567,9 +1591,9 @@
     "url": "https://bit.ly/48IgVk0",
     "description": "Developmental psychology, clinical psychology",
     "field": "Developmental psychology, clinical psychology",
-    "scraped_date": "2026-12-01T15:25:55.537195",
+    "scraped_date": "2026-12-02T21:03:43.067902",
     "is_active": 1,
-    "id": 131
+    "id": 133
   },
   {
     "title": "Pre-Doctoral Research Fellow in Economics",
@@ -1579,9 +1603,9 @@
     "url": "https://bit.ly/3QNqJmH",
     "description": "Projects in applied microeconomics, with a focus on higher education, skills, and labor-market outcomes.",
     "field": "Projects in applied microeconomics, with a focus on higher education, skills, and labor-market outcomes.",
-    "scraped_date": "2026-12-01T15:25:55.537305",
+    "scraped_date": "2026-12-02T21:03:43.068008",
     "is_active": 1,
-    "id": 132
+    "id": 134
   },
   {
     "title": "Junior/Assistant/Associate Specialist",
@@ -1591,9 +1615,9 @@
     "url": "https://bit.ly/4f53TB5",
     "description": "The Research Assistant/Associate (campus title: Junior/Assistant/Associate Specialist) is a critical member of CPL research teams working on policy issues such as criminal justice, education, employment, health, and the social safety net.",
     "field": "The Research Assistant/Associate (campus title: Junior/Assistant/Associate Specialist) is a critical member of CPL research teams working on policy issues such as criminal justice, education, employment, health, and the social safety net.",
-    "scraped_date": "2026-12-01T15:25:55.537408",
+    "scraped_date": "2026-12-02T21:03:43.068111",
     "is_active": 1,
-    "id": 133
+    "id": 135
   },
   {
     "title": "Pre-Doctoral Researcher",
@@ -1603,9 +1627,9 @@
     "url": "https://bit.ly/4usyNrd",
     "description": "Empirical research projects in applied economics and political economy",
     "field": "Empirical research projects in applied economics and political economy",
-    "scraped_date": "2026-12-01T15:25:55.537513",
+    "scraped_date": "2026-12-02T21:03:43.068214",
     "is_active": 1,
-    "id": 134
+    "id": 136
   },
   {
     "title": "Research Specialist II",
@@ -1615,9 +1639,9 @@
     "url": "https://bit.ly/3P4sUl8",
     "description": "Sociology, housing inequality research, poverty research",
     "field": "Sociology, housing inequality research, poverty research",
-    "scraped_date": "2026-12-01T15:25:55.537614",
+    "scraped_date": "2026-12-02T21:03:43.068312",
     "is_active": 1,
-    "id": 135
+    "id": 137
   },
   {
     "title": "Research Assistant II",
@@ -1627,9 +1651,9 @@
     "url": "https://bit.ly/4cHf9Rn",
     "description": "Psychology; politics; natural language models",
     "field": "Psychology; politics; natural language models",
-    "scraped_date": "2026-12-01T15:25:55.537745",
+    "scraped_date": "2026-12-02T21:03:43.068409",
     "is_active": 1,
-    "id": 136
+    "id": 138
   },
   {
     "title": "Research and Project Assistant (Job ID: 2026-3841)",
@@ -1639,9 +1663,9 @@
     "url": "https://bit.ly/48xaoIT",
     "description": "PK-12 and higher education policy topics",
     "field": "PK-12 and higher education policy topics",
-    "scraped_date": "2026-12-01T15:25:55.537835",
+    "scraped_date": "2026-12-02T21:03:43.068488",
     "is_active": 1,
-    "id": 137
+    "id": 139
   },
   {
     "title": "Full-Time Research Assistant",
@@ -1651,9 +1675,9 @@
     "url": "https://bit.ly/3OMpFP4",
     "description": "Energy/Environmental, Public Finance, Trade, and Health economics",
     "field": "Energy/Environmental, Public Finance, Trade, and Health economics",
-    "scraped_date": "2026-12-01T15:25:55.537936",
+    "scraped_date": "2026-12-02T21:03:43.068587",
     "is_active": 1,
-    "id": 138
+    "id": 140
   },
   {
     "title": "Senior Research Support Associate",
@@ -1663,9 +1687,9 @@
     "url": "https://bit.ly/47TFeel",
     "description": "Political Economy, Causal Inference, Quantitative Methods",
     "field": "Political Economy, Causal Inference, Quantitative Methods",
-    "scraped_date": "2026-12-01T15:25:55.538038",
+    "scraped_date": "2026-12-02T21:03:43.068711",
     "is_active": 1,
-    "id": 139
+    "id": 141
   },
   {
     "title": "Social Sciences Researcher/ Pre-Doc",
@@ -1675,9 +1699,9 @@
     "url": "https://bit.ly/4vkASqC",
     "description": "Education, behavioral economics, experimental economics",
     "field": "Education, behavioral economics, experimental economics",
-    "scraped_date": "2026-12-01T15:25:55.538139",
+    "scraped_date": "2026-12-02T21:03:43.068805",
     "is_active": 1,
-    "id": 140
+    "id": 142
   },
   {
     "title": "IRiSS Pre-Doctoral Researchers",
@@ -1687,9 +1711,9 @@
     "url": "https://bit.ly/4smJkmH",
     "description": "Communication, Economics, Political Science, Psychology, Sociology",
     "field": "Communication, Economics, Political Science, Psychology, Sociology",
-    "scraped_date": "2026-12-01T15:25:55.538252",
+    "scraped_date": "2026-12-02T21:03:43.068888",
     "is_active": 1,
-    "id": 141
+    "id": 143
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -1699,9 +1723,9 @@
     "url": "https://bit.ly/4tvq2fO",
     "description": "Sociology of work and organizations",
     "field": "Sociology of work and organizations",
-    "scraped_date": "2026-12-01T15:25:55.538380",
+    "scraped_date": "2026-12-02T21:03:43.068958",
     "is_active": 1,
-    "id": 142
+    "id": 144
   },
   {
     "title": "Junior Specialist/ Assistant Specialist",
@@ -1711,9 +1735,9 @@
     "url": "https://bit.ly/4sUKsi8",
     "description": "Behavioral economics and finance, intersecting with topics in applied microeconomics, macro-finance, labor, and health.",
     "field": "Behavioral economics and finance, intersecting with topics in applied microeconomics, macro-finance, labor, and health.",
-    "scraped_date": "2026-12-01T15:25:55.538470",
+    "scraped_date": "2026-12-02T21:03:43.069040",
     "is_active": 1,
-    "id": 143
+    "id": 145
   },
   {
     "title": "Data Analyst",
@@ -1723,9 +1747,9 @@
     "url": "https://bit.ly/3PvFYQq",
     "description": "Health, Public Policy, Statistics and Econometrics, Health Decision Science, Disease Simulation Modeling",
     "field": "Health, Public Policy, Statistics and Econometrics, Health Decision Science, Disease Simulation Modeling",
-    "scraped_date": "2026-12-01T15:25:55.538551",
+    "scraped_date": "2026-12-02T21:03:43.069110",
     "is_active": 1,
-    "id": 144
+    "id": 146
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -1735,9 +1759,9 @@
     "url": "https://bit.ly/47MWHG6",
     "description": "Applied economics",
     "field": "Applied economics",
-    "scraped_date": "2026-12-01T15:25:55.538664",
+    "scraped_date": "2026-12-02T21:03:43.069214",
     "is_active": 1,
-    "id": 145
+    "id": 147
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -1747,9 +1771,9 @@
     "url": "https://bit.ly/3WAC5tN",
     "description": "Asset pricing, household and consumer finance, behavioral economics, macroeconomics, and micro-econometrics",
     "field": "Asset pricing, household and consumer finance, behavioral economics, macroeconomics, and micro-econometrics",
-    "scraped_date": "2026-12-01T15:25:55.538805",
+    "scraped_date": "2026-12-02T21:03:43.069314",
     "is_active": 1,
-    "id": 146
+    "id": 148
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -1759,9 +1783,9 @@
     "url": "https://bit.ly/4rBEoe4",
     "description": "Quantitative Social Science, Organizational Behavior, Psychology, Management",
     "field": "Quantitative Social Science, Organizational Behavior, Psychology, Management",
-    "scraped_date": "2026-12-01T15:25:55.538886",
+    "scraped_date": "2026-12-02T21:03:43.069387",
     "is_active": 1,
-    "id": 147
+    "id": 149
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -1771,9 +1795,9 @@
     "url": "https://bit.ly/43aPcWm",
     "description": "Fintech, cryptocurrencies and blockchain, financial intermediation, and consumer finance",
     "field": "Fintech, cryptocurrencies and blockchain, financial intermediation, and consumer finance",
-    "scraped_date": "2026-12-01T15:25:55.538986",
+    "scraped_date": "2026-12-02T21:03:43.069481",
     "is_active": 1,
-    "id": 148
+    "id": 150
   },
   {
     "title": "Staff Research Associate I",
@@ -1783,9 +1807,9 @@
     "url": "https://bit.ly/485Jebs",
     "description": "Behavioral Science, Health",
     "field": "Behavioral Science, Health",
-    "scraped_date": "2026-12-01T15:25:55.539087",
+    "scraped_date": "2026-12-02T21:03:43.069578",
     "is_active": 1,
-    "id": 149
+    "id": 151
   },
   {
     "title": "Research Assistant",
@@ -1795,9 +1819,9 @@
     "url": "https://bit.ly/4866JkL",
     "description": "Social Psychology (social identities, perceptions, and behavior, with both adult and child populations)",
     "field": "Social Psychology (social identities, perceptions, and behavior, with both adult and child populations)",
-    "scraped_date": "2026-12-01T15:25:55.539193",
+    "scraped_date": "2026-12-02T21:03:43.069697",
     "is_active": 1,
-    "id": 150
+    "id": 152
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -1807,9 +1831,9 @@
     "url": "https://bit.ly/4bMFmgP",
     "description": "Macroeconomics and Labour Economics",
     "field": "Macroeconomics and Labour Economics",
-    "scraped_date": "2026-12-01T15:25:55.539294",
+    "scraped_date": "2026-12-02T21:03:43.069798",
     "is_active": 1,
-    "id": 151
+    "id": 153
   },
   {
     "title": "Research in Applied Political Economy",
@@ -1819,9 +1843,9 @@
     "url": "https://bit.ly/4sjW7H3",
     "description": "Applied political economy at the intersection of politics and economics, on topics of state surveillance and political violence.",
     "field": "Applied political economy at the intersection of politics and economics, on topics of state surveillance and political violence.",
-    "scraped_date": "2026-12-01T15:25:55.539397",
+    "scraped_date": "2026-12-02T21:03:43.069898",
     "is_active": 1,
-    "id": 152
+    "id": 154
   },
   {
     "title": "Pre-Doctoral Technical Associate",
@@ -1831,9 +1855,9 @@
     "url": "https://bit.ly/4bxS0A1",
     "description": "Marketing, economics, operations, management",
     "field": "Marketing, economics, operations, management",
-    "scraped_date": "2026-12-01T15:25:55.539474",
+    "scraped_date": "2026-12-02T21:03:43.069968",
     "is_active": 1,
-    "id": 153
+    "id": 155
   },
   {
     "title": "Full-Time Pre-Doc Project Manager",
@@ -1843,9 +1867,9 @@
     "url": "https://bit.ly/47ImRJ3",
     "description": "Income Inequality, Public Policy, Economic Mobility",
     "field": "Income Inequality, Public Policy, Economic Mobility",
-    "scraped_date": "2026-12-01T15:25:55.539574",
+    "scraped_date": "2026-12-02T21:03:43.070064",
     "is_active": 1,
-    "id": 154
+    "id": 156
   },
   {
     "title": "Full-Time Research Assistant",
@@ -1855,9 +1879,9 @@
     "url": "https://bit.ly/4bzakZO",
     "description": "Political Economy, Development, Economic History",
     "field": "Political Economy, Development, Economic History",
-    "scraped_date": "2026-12-01T15:25:55.539652",
+    "scraped_date": "2026-12-02T21:03:43.070140",
     "is_active": 1,
-    "id": 155
+    "id": 157
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -1867,9 +1891,9 @@
     "url": "https://bit.ly/4sapc7Q",
     "description": "Finance, Accounting",
     "field": "Finance, Accounting",
-    "scraped_date": "2026-12-01T15:25:55.539749",
+    "scraped_date": "2026-12-02T21:03:43.070213",
     "is_active": 1,
-    "id": 156
+    "id": 158
   },
   {
     "title": "RA with ECHOlab/Center on Food Security and the Environment (FSE)",
@@ -1879,9 +1903,9 @@
     "url": "https://bit.ly/3NCH5x5",
     "description": "N/A",
     "field": "N/A",
-    "scraped_date": "2026-12-01T15:25:55.539857",
+    "scraped_date": "2026-12-02T21:03:43.070308",
     "is_active": 1,
-    "id": 157
+    "id": 159
   },
   {
     "title": "Pre-Doctoral Research Position in Digital Economics and AI",
@@ -1891,9 +1915,9 @@
     "url": "https://bit.ly/4ruEYcy",
     "description": "Marketing, Economics, Management, Operations",
     "field": "Marketing, Economics, Management, Operations",
-    "scraped_date": "2026-12-01T15:25:55.539968",
+    "scraped_date": "2026-12-02T21:03:43.070407",
     "is_active": 1,
-    "id": 158
+    "id": 160
   },
   {
     "title": "Pre-Doctoral Research Associate in Economics",
@@ -1903,9 +1927,9 @@
     "url": "https://bit.ly/40YnzOu",
     "description": "Labor, Crime, Housing",
     "field": "Labor, Crime, Housing",
-    "scraped_date": "2026-12-01T15:25:55.540070",
+    "scraped_date": "2026-12-02T21:03:43.070501",
     "is_active": 1,
-    "id": 159
+    "id": 161
   },
   {
     "title": "Full-Time Research Assistant",
@@ -1915,9 +1939,9 @@
     "url": "https://bit.ly/4spOVsD",
     "description": "Applied microeconomics focusing on health care, industrial organization, productivity, and organizational economics",
     "field": "Applied microeconomics focusing on health care, industrial organization, productivity, and organizational economics",
-    "scraped_date": "2026-12-01T15:25:55.540173",
+    "scraped_date": "2026-12-02T21:03:43.070612",
     "is_active": 1,
-    "id": 160
+    "id": 162
   },
   {
     "title": "CSAP Predoc: Polarization and Inequality in the U.S. Criminal Legal System",
@@ -1927,9 +1951,9 @@
     "url": "https://bit.ly/4rciaxY",
     "description": "Quantitative political science",
     "field": "Quantitative political science",
-    "scraped_date": "2026-12-01T15:25:55.540258",
+    "scraped_date": "2026-12-02T21:03:43.070695",
     "is_active": 1,
-    "id": 161
+    "id": 163
   },
   {
     "title": "Tobin Pre-Doctoral Fellowship",
@@ -1939,9 +1963,9 @@
     "url": "https://bit.ly/46DTuar",
     "description": "Public economics, urban economics, labor economics, environmental economics, law and economics, and political economy",
     "field": "Public economics, urban economics, labor economics, environmental economics, law and economics, and political economy",
-    "scraped_date": "2026-12-01T15:25:55.540340",
+    "scraped_date": "2026-12-02T21:03:43.070772",
     "is_active": 1,
-    "id": 162
+    "id": 164
   },
   {
     "title": "Research Assistant - 260000AZ",
@@ -1951,9 +1975,9 @@
     "url": "https://bit.ly/4rjlRlH",
     "description": "Finance (environmental, development, macro)",
     "field": "Finance (environmental, development, macro)",
-    "scraped_date": "2026-12-01T15:25:55.540420",
+    "scraped_date": "2026-12-02T21:03:43.070847",
     "is_active": 1,
-    "id": 163
+    "id": 165
   },
   {
     "title": "Pre-Doctoral Research Assistant, Economics",
@@ -1963,9 +1987,9 @@
     "url": "https://bit.ly/4rY7VOY",
     "description": "The role involves close collaboration on new and ongoing research projects. Research areas may include, but are not limited to:",
     "field": "The role involves close collaboration on new and ongoing research projects. Research areas may include, but are not limited to:",
-    "scraped_date": "2026-12-01T15:25:55.540527",
+    "scraped_date": "2026-12-02T21:03:43.070953",
     "is_active": 1,
-    "id": 164
+    "id": 166
   },
   {
     "title": "Research Professional",
@@ -1975,9 +1999,9 @@
     "url": "https://bit.ly/40nm5gs",
     "description": "Climate change; development economics; agricultural labor and markets",
     "field": "Climate change; development economics; agricultural labor and markets",
-    "scraped_date": "2026-12-01T15:25:55.540630",
+    "scraped_date": "2026-12-02T21:03:43.071059",
     "is_active": 1,
-    "id": 165
+    "id": 167
   },
   {
     "title": "Pre-Doctoral Fellowship",
@@ -1987,9 +2011,9 @@
     "url": "https://bit.ly/4qHxClq",
     "description": "Political Economy, Economic History, Cultural Economics",
     "field": "Political Economy, Economic History, Cultural Economics",
-    "scraped_date": "2026-12-01T15:25:55.540854",
+    "scraped_date": "2026-12-02T21:03:43.071248",
     "is_active": 1,
-    "id": 166
+    "id": 168
   },
   {
     "title": "Research Assistant",
@@ -1999,9 +2023,9 @@
     "url": "https://bit.ly/3OlHJiD",
     "description": "Economics opportunity, labor market outcomes",
     "field": "Economics opportunity, labor market outcomes",
-    "scraped_date": "2026-12-01T15:25:55.540937",
+    "scraped_date": "2026-12-02T21:03:43.071319",
     "is_active": 1,
-    "id": 167
+    "id": 169
   },
   {
     "title": "Pre-Doctoral Research Fellow in International Trade, Industrial Organization, Urban/Spatial Economics",
@@ -2011,9 +2035,9 @@
     "url": "https://bit.ly/4tDNFDG",
     "description": "International Trade, Industrial Organization, Urban/Spatial Economics",
     "field": "International Trade, Industrial Organization, Urban/Spatial Economics",
-    "scraped_date": "2026-12-01T15:25:55.541039",
+    "scraped_date": "2026-12-02T21:03:43.071420",
     "is_active": 1,
-    "id": 168
+    "id": 170
   },
   {
     "title": "Pre-Doctoral Fellow",
@@ -2023,9 +2047,9 @@
     "url": "https://bit.ly/4rh3Fd5",
     "description": "Microeconomics, Behavioral Economics, Experimental Economics",
     "field": "Microeconomics, Behavioral Economics, Experimental Economics",
-    "scraped_date": "2026-12-01T15:25:55.541144",
+    "scraped_date": "2026-12-02T21:03:43.071512",
     "is_active": 1,
-    "id": 169
+    "id": 171
   },
   {
     "title": "Behavioral Research Fellow (Pre-Doc)",
@@ -2035,9 +2059,9 @@
     "url": "https://bit.ly/4rFGgSr",
     "description": "Behavioral Science, Marketing, Organizational Behavior",
     "field": "Behavioral Science, Marketing, Organizational Behavior",
-    "scraped_date": "2026-12-01T15:25:55.541347",
+    "scraped_date": "2026-12-02T21:03:43.071725",
     "is_active": 1,
-    "id": 170
+    "id": 172
   },
   {
     "title": "Pre-Doctoral Research Assistant",
@@ -2047,9 +2071,9 @@
     "url": "https://bit.ly/3OnnZLn",
     "description": "Behavioral Economics, Public Economics",
     "field": "Behavioral Economics, Public Economics",
-    "scraped_date": "2026-12-01T15:25:55.541455",
+    "scraped_date": "2026-12-02T21:03:43.071829",
     "is_active": 1,
-    "id": 171
+    "id": 173
   },
   {
     "title": "Replication Lab Coordinator & Research Assistant (Research Aide IV)",
@@ -2059,9 +2083,9 @@
     "url": "https://bit.ly/4a4S5Mc",
     "description": "Data Science and Tech Innovation; Public Economics; Public Policy; Labor; Econometrics and Statistics",
     "field": "Data Science and Tech Innovation; Public Economics; Public Policy; Labor; Econometrics and Statistics",
-    "scraped_date": "2026-12-01T15:25:55.541561",
+    "scraped_date": "2026-12-02T21:03:43.071936",
     "is_active": 1,
-    "id": 172
+    "id": 174
   },
   {
     "title": "Research Assistant, Retirement Security Project, Economic Studies",
@@ -2071,8 +2095,8 @@
     "url": "https://bit.ly/4ksG9aG",
     "description": "Research topics cover a full range of public policy issues in economics, foreign policy, development, governance and metropolitan policy.",
     "field": "Research topics cover a full range of public policy issues in economics, foreign policy, development, governance and metropolitan policy.",
-    "scraped_date": "2026-12-01T15:25:55.541665",
+    "scraped_date": "2026-12-02T21:03:43.072038",
     "is_active": 1,
-    "id": 173
+    "id": 175
   }
 ]
